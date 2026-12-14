@@ -2,6 +2,12 @@
 
 MCP Desk lets Claude use a computer, server, Android phone or Chrome browser that you own. Once a device is connected, Claude can look at the screen, click and type, open apps and websites, run commands and work with files on that device. You choose which devices to connect and approve each access.
 
+## Install in Claude Code
+
+```
+/plugin install mcpdesk --marketplace mcpdesk/mcpdesk-connectors
+```
+
 ## Setup
 
 1. Install the MCP Desk agent on your computer or Android phone, or the MCP Desk Chrome extension in your browser. Downloads are at https://mcpdesk.ai/.
