@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "mcpdesk": {
+      "type": "streamable-http",
+      "url": "https://mcp.mcpdesk.ai/oauth/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://mcpdesk.ai/authorize",
+            "tokenUrl": "https://mcpdesk.ai/oauth/token",
+            "registrationUrl": "https://mcpdesk.ai/oauth/register",
+            "client": { "mode": "dcr" },
+            "defaultScopes": ["mcp:desk"]
+          }
+        }
+      }
+    }
+  }
+}

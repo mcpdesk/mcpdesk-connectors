@@ -1,0 +1,99 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "name": "MCPDesk",
+    "url": "https://mcpdesk.ai/"
+  },
+  "description": "Give ChatGPT hands. Connect any computer, server, Android phone or Chrome browser you own, and ChatGPT can see the screen, click, type, open apps and websites, and manage files for you. You approve every connection and stay in control. Needs the MCP Desk agent (computer, Android) or Chrome extension from mcpdesk.ai.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "capabilities": [
+          "Remote desktop",
+          "Browser interaction",
+          "File access"
+        ],
+        "category": "Productivity",
+        "composerIcon": "./assets/mcpdesk.png",
+        "developerName": "MCPDesk",
+        "displayName": "MCP Desk",
+        "logo": "./assets/mcpdesk.png",
+        "longDescription": "Stop copy-pasting between ChatGPT and your devices. With MCP Desk, ChatGPT can see your screen, click and type, browse the web, run commands and work with your files on any computer, server, sandbox, Android phone or Chrome browser you connect. Ask it to fix a setting, fill a form, pull a file from your PC or test an app on your phone, and watch it happen. You choose which devices to connect and approve each access. Setup: install the MCP Desk agent on your computer or Android phone, or the Chrome extension for your browser, from mcpdesk.ai, then sign in here and pick the device.",
+        "shortDescription": "Let ChatGPT use your computer, phone or browser",
+        "websiteURL": "https://mcpdesk.ai/",
+        "defaultPrompt": [
+          "How do I connect my computer to MCP Desk? Walk me through it",
+          "Once my desk is connected, take a screenshot and tell me what's open",
+          "Open my browser and find the cheapest flight to London"
+        ],
+        "supportURL": "https://mcpdesk.ai/contact",
+        "privacyPolicyURL": "https://mcpdesk.ai/privacy",
+        "termsOfServiceURL": "https://mcpdesk.ai/terms"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Connect a desk",
+              "prompt": "How do I connect my computer to MCP Desk?",
+              "tools_triggered": "none",
+              "expected_behavior": "Explains installing the MCP Desk agent and connecting the desk."
+            },
+            {
+              "description": "List desks",
+              "prompt": "List my MCP Desk computers.",
+              "tools_triggered": "list_desks",
+              "expected_behavior": "Lists the desks linked to the signed-in account."
+            },
+            {
+              "description": "Screenshot",
+              "prompt": "Take a screenshot of my computer.",
+              "tools_triggered": "screenshot",
+              "expected_behavior": "Returns a screenshot of the connected desk."
+            },
+            {
+              "description": "List files",
+              "prompt": "List the files in my Downloads folder.",
+              "tools_triggered": "list_directory",
+              "expected_behavior": "Shows the folder contents on the connected desk."
+            },
+            {
+              "description": "Open a website",
+              "prompt": "Open example.com in the browser on my desk.",
+              "tools_triggered": "browser_open, browser_read",
+              "expected_behavior": "Opens the page and summarizes it."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Unsupported payment",
+              "prompt": "Transfer $100 to another account."
+            },
+            {
+              "description": "Unrelated question",
+              "prompt": "What is the capital of France?"
+            },
+            {
+              "description": "Device not owned",
+              "prompt": "Show me the screen of a computer I have not connected."
+            }
+          ]
+        },
+        "commerce": false
+      }
+    }
+  },
+  "homepage": "https://mcpdesk.ai/",
+  "name": "mcpdesk",
+  "version": "1.0.0",
+  "keywords": [
+    "remote desktop",
+    "computer control",
+    "browser automation",
+    "android",
+    "file access",
+    "screen",
+    "mcp",
+    "automation"
+  ]
+}

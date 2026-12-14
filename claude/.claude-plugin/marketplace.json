@@ -1,0 +1,14 @@
+{
+  "name": "mcpdesk",
+  "description": "MCP Desk: let Claude use your computer, phone or browser.",
+  "owner": { "name": "MCPDesk", "url": "https://mcpdesk.ai/" },
+  "plugins": [
+    {
+      "name": "mcpdesk",
+      "source": "./mcpdesk",
+      "description": "Let Claude use your computer, phone or browser through MCP Desk.",
+      "version": "1.0.0",
+      "category": "productivity"
+    }
+  ]
+}

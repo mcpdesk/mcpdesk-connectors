@@ -1,0 +1,41 @@
+{
+  "interface": {
+    "capabilities": [
+      "Remote desktop",
+      "Browser interaction",
+      "File access"
+    ],
+    "category": "Productivity",
+    "composerIcon": "./assets/mcpdesk.png",
+    "developerName": "MCPDesk",
+    "displayName": "MCP Desk",
+    "logo": "./assets/mcpdesk.png",
+    "longDescription": "Stop copy-pasting between ChatGPT and your devices. With MCP Desk, ChatGPT can see your screen, click and type, browse the web, run commands and work with your files on any computer, server, sandbox, Android phone or Chrome browser you connect. Ask it to fix a setting, fill a form, pull a file from your PC or test an app on your phone, and watch it happen. You choose which devices to connect and approve each access. Setup: install the MCP Desk agent on your computer or Android phone, or the Chrome extension for your browser, from mcpdesk.ai, then sign in here and pick the device.",
+    "shortDescription": "Let ChatGPT use your computer, phone or browser",
+    "websiteURL": "https://mcpdesk.ai/",
+    "defaultPrompt": [
+      "How do I connect my computer to MCP Desk? Walk me through it",
+      "Once my desk is connected, take a screenshot and tell me what's open",
+      "Open my browser and find the cheapest flight to London"
+    ]
+  },
+  "name": "mcpdesk",
+  "version": "1.0.0",
+  "description": "Give ChatGPT hands. Connect any computer, server, Android phone or Chrome browser you own, and ChatGPT can see the screen, click, type, open apps and websites, and manage files for you. You approve every connection and stay in control. Needs the MCP Desk agent (computer, Android) or Chrome extension from mcpdesk.ai.",
+  "author": {
+    "name": "MCPDesk",
+    "url": "https://mcpdesk.ai/"
+  },
+  "keywords": [
+    "remote desktop",
+    "computer control",
+    "browser automation",
+    "android",
+    "file access",
+    "screen",
+    "mcp",
+    "automation"
+  ],
+  "homepage": "https://mcpdesk.ai/",
+  "mcpServers": "./mcp.json"
+}
