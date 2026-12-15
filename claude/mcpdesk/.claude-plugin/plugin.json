@@ -1,6 +1,6 @@
 {
   "name": "mcpdesk",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Give Claude hands. Connect any computer, server, Android phone or Chrome browser you own, and Claude can see the screen, click, type, open apps and websites, and manage files for you. You approve every connection. Needs the MCP Desk agent (computer, Android) or Chrome extension from mcpdesk.ai.",
   "author": {
     "name": "MCPDesk",
